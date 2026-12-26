@@ -872,6 +872,7 @@ from per_user group by nights&gt;0 order by night_buyer;
 <p>Open Ask the data from the local dashboard. Q1 through Q12 execute the report queries. Metric questions can select city, night/day, week and assignment. Each answer shows the SQL and bound values; a follow-up can change a filter. Unsupported questions request clarification.</p>
 <h2>AI judgment</h2>
 <p>AI inspected the archive, authored and ran the cleaning, SQL, calculations, dashboard and checks, and drafted the decision. An initial assertion assumed duplicate IDs had byte-identical records. It failed on the actual data. Comparing differing fields exposed city aliases and alternate timestamp representations. The replacement assertion compares normalized records before dropping duplicates. Check this yourself against a repeated ID. Tests also reconcile parent refunds, join counts, calendar costs and dashboard ratios. These checks establish internal consistency; review the cost-sheet wording independently.</p>
-<p>Your independent check: [Describe what you personally ran, the output, and what you concluded.]
-Your own judgment: [Which AI assumption did you challenge or retain, and why?]</p>
+<p><strong>My independent check.</strong> On the live dashboard, I compared night orders across all four cities with night orders in Bengaluru. Across all cities I saw 29,343 orders and −₹21.52 contribution per order. Bengaluru showed 10,070 orders and −₹1.77 per order.</p>
+<p><strong>My judgment.</strong> I’d test paid night delivery in Bengaluru because its loss of ₹1.77 per order puts it close to break-even. Whether charging a fee brings it to break-even is what I’d test.</p>
+<p><strong>AI’s role.</strong> AI separately checked the contribution calculation against the supplied order and cost data and tested the dashboard filters. I used the live dashboard to make the comparison above.</p>
 </article></body></html>

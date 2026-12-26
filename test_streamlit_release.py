@@ -32,7 +32,7 @@ class StreamlitAcceptance(unittest.TestCase):
         for page in ['Report and CFO memo','AI judgment']:
             app.radio[0].set_value(page).run()
             self.assertFalse(list(app.exception))
-            self.assertIn('Your independent check',app.markdown[-1].value)
+            self.assertIn('My independent check',app.markdown[-1].value)
     def test_archive_free_official_queries(self):
         public=Aggregates(ROOT/'public_metrics.json')
         for n in range(1,13):

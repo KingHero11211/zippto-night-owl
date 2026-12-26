@@ -313,5 +313,8 @@ Open Ask the data from the local dashboard. Q1 through Q12 execute the report qu
 
 AI inspected the archive, authored and ran the cleaning, SQL, calculations, dashboard and checks, and drafted the decision. An initial assertion assumed duplicate IDs had byte-identical records. It failed on the actual data. Comparing differing fields exposed city aliases and alternate timestamp representations. The replacement assertion compares normalized records before dropping duplicates. Check this yourself against a repeated ID. Tests also reconcile parent refunds, join counts, calendar costs and dashboard ratios. These checks establish internal consistency; review the cost-sheet wording independently.
 
-Your independent check: [Describe what you personally ran, the output, and what you concluded.]
-Your own judgment: [Which AI assumption did you challenge or retain, and why?]
+**My independent check.** On the live dashboard, I compared night orders across all four cities with night orders in Bengaluru. Across all cities I saw 29,343 orders and −₹21.52 contribution per order. Bengaluru showed 10,070 orders and −₹1.77 per order.
+
+**My judgment.** I’d test paid night delivery in Bengaluru because its loss of ₹1.77 per order puts it close to break-even. Whether charging a fee brings it to break-even is what I’d test.
+
+**AI’s role.** AI separately checked the contribution calculation against the supplied order and cost data and tested the dashboard filters. I used the live dashboard to make the comparison above.
